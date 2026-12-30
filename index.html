@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greeting-cards</title>
+  
+  <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <script src="https://kit.fontawesome.com/ae477d503f.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" type="image/x-icon" href="images/logo.svg">
+</head>
+<body>
+
+<!-- Main Navbar -->
+<header>
+  <div class="container">
+    <nav class="navbar navbar-expand-lg">
+      <div class="w-100 d-flex justify-content-between align-items-center">
+        <!-- Logo -->
+        <a class="navbar-brand" href="#"><img src="images/logo.svg"></a>
+        <!-- Toggle button for small screens -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav"
+          aria-controls="mobileNav">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <div class="collapse navbar-collapse justify-content-center">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">المميزات</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">الاسعار </a></li>
+            <li class="nav-item"><a class="nav-link" href="#service">المقالات</a></li>
+            <li class="nav-item"><a class="nav-link" href="#service">اتصل بنا</a></li>
+          </ul>
+        </div>
+
+        <!-- Call to Action Button -->
+        <div class="btn_group d-flex align-items-center">
+          <a href="#" class="btn">اشترك الآن</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Off-Canvas Sidebar for Mobile -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+      <div class="offcanvas-header">
+        <!-- <h5 class="offcanvas-title" id="mobileNavLabel">القائمة</h5> -->
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">المميزات</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">الاسعار </a></li>
+            <li class="nav-item"><a class="nav-link" href="#service">المقالات</a></li>
+            <li class="nav-item"><a class="nav-link" href="#service">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7" data-aos="fade-left" data-aos-easing="ease-in-out">
+        <h1>بطاقة تهنئة تليق باسمك…<br>وتوصل رسالتك بأناقة</h1>
+        <p>
+          نصمم لك بطاقات تهنئة رقمية مخصصة بالاسم والشعار، جاهزة للإرسال والمشاركة في ثوانٍ، بتصميم يعكس ذوقك وهويتك.
+        </p>
+        <div class="d-flex align-items-center gap-20 flex-wrap">
+          <a href="application" class="btn">اطلب بطاقتك الآن</a>
+          <a href="" class="btn btn-border disabled-link">شاهد نماذج الأعمال</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="img_box">
+          <img src="images/hero_img.png" class="hero_img" data-aos="fade-right" data-aos-easing="ease-in-out">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero_cards">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 d-flex justify-content-between gap-20">
+        <div class="card" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <div class="card_icon">
+            <img src="images/ph_users.svg">
+          </div>
+          <h3 class="mb-0">واجـهة عربيــة <br>بالـــــــــــكامل</h3>
+          <p class="mb-0">مصممة لطريقة الشغل في بلدك</p>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-delay="200">
+          <div class="card_icon">
+            <img src="images/line-md_security.svg">
+          </div>
+          <h3 class="mb-0">متوافقة مع قوانين <br />  العمل المصــــــــــــري</h3>
+          <p class="mb-0">بمحرّك قانوني مدمج</p>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-delay="400">
+          <div class="card_icon">
+            <img src="images/mynaui_lightning.svg">
+          </div>
+          <h3 class="mb-0">مصممة لتخدم <br>شــــــــــــــــركتك</h3>
+          <p class="mb-0">تكبر معاك من ١٠ موظفين  لأكتر من ١٠٠ بسهولة</p>
+        </div>
+      </div>
+      <div class="col-lg-5">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Join Us Section -->
+<section class="join-us py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Text Section -->
+      <div class="col-lg-6" data-aos="fade-left" data-aos-easing="ease-in-out">
+        <span class="badge mb-5">
+          <i class="bi bi-check2-circle"></i> انضم للقائمة المبكرة
+        </span>
+        <h2 class="mb-5">من أول موظف لحد ما فريقك يكبر... إحنا معاك خطوة بخطوة</h2>
+        <p class="mb-5">
+          المنصة بتسهل عليك إدارة الرواتب، العقود، والحضور بكل بساطة. كل حاجة قانونية، ومتوافقة تمامًا مع قانون العمل المحلي. وتشتغل بيها من أول موظف لحد ما فريقك يتوسع. ركّز على نمو شغلك، وسيب الباقي علينا.
+        </p>
+        <a href="application" class="btn">انضم الآن</a>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="card" data-aos="fade-right" data-aos-easing="ease-in-out">
+              <div class="card_icon">
+                <img src="images/material-symbols_language.svg">
+              </div>
+              <h3>واجهة عربية بالكامل</h3>
+              <p class="mb-0">مصممة خصيصًا لتناسب سير العمل العربي، مش ترجمة بعد الفكرة.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card" data-aos="fade-right" data-aos-easing="ease-in-out" data-aos-delay="200">
+              <div class="card_icon">
+                <img src="images/eos-icons_file-system.svg">
+              </div>
+              <h3>نظام موارد بشرية مرن وقابل للتوسّع</h3>
+              <p class="mb-0">
+                وحدات قابلة للتشغيل الفوري، تقدر تضيفها أو تعدّلها بسهولة، وبتكبر مع فريقك من ١٠ لحد ١٠٠ موظف وأكثر.
+              </p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card" data-aos="fade-right" data-aos-easing="ease-in-out" data-aos-delay="400">
+              <div class="card_icon">
+                <img src="images/lsicon_setting-filled.svg">
+              </div>
+              <h3>نظام قانوني متوافق مع السوق المحلي</h3>
+              <p class="mb-0">شغال حاليًا في مصر، وقريبًا في الخليج والدول العربية بمحرّك قانوني مدمج يدعم الأنظمة المحلية.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card" data-aos="fade-right" data-aos-easing="ease-in-out" data-aos-delay="600">
+              <div class="card_icon">
+                <img src="images/mage_dashboard-fill.svg">
+              </div>
+              <h3>لوحة تحكم موحدة</h3>
+              <p class="mb-0">كل حاجة في مكان واحد: الرواتب، الحضور، تسجيل الموظفين، والتقارير الجاهزة للمراجعة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about_us py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <img src="images/about_img.png" data-aos="fade-left" data-aos-easing="ease-in-out">
+      </div>
+      <div class="col-lg-6" data-aos="fade-right" data-aos-easing="ease-in-out">
+        <span class="badge mb-4">
+           معلومات عننا
+        </span>
+        <h2 class="mb-4">منصة موارد بشرية مصممة للشـــــــــركات، ومبنية خصيصًا علشان السوق المصري</h2>
+        <p class="mb-0">
+          جذور هو نظام موارد بشرية محلي ومرن، بيكبر مع شركتك الناشئة خطوة بخطوة
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features py-5" id="features">
+  <div class="container">
+    <span class="badge mb-4" data-aos="fade-up" data-aos-easing="ease-in-out">
+      مهما كان حجم شركتك، جُذور ماشية معاك
+    </span>
+    <h2 class="mb-4" data-aos="fade-up" data-aos-easing="ease-in-out">منصة واحدة تساعدك ترتّب شركتك وتدير فريقك بسهولة</h2>
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="feature_block green" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <img src="images/2.svg">
+          <h3>للشركات الناشئة والصغيرة</h3>
+          <p>
+            لو عندك ستارت أب أو بيزنس صغير، جُذور بتسهّل عليك المرتبات، الحضور والانصراف، والعقود – كله بالعربي وبما يتماشى ١٠٠٪ مع قانون العمل المصري.
+          </p>
+          <span class="badge">معمولة للمؤسسين. سهلة في البداية، وبتكبر معاك.</span>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="feature_block blue" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <img src="images/3.svg">
+          <h3>للشركات الكبيرة والمؤسسات</h3>
+          <p>
+            لو بتدير فريق كبير أو عندك أكتر من فرع، جُذور بتسهّل الإدارة، وتقلّل الشغل اليدوي، وبتضمن التزام قانوني واضح من مكان واحد.
+          </p>
+          <span class="badge">منصة واحدة. متخصصة للسوق المصري. وبتشتغل على مستوى كبير.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="service py-5" id="service">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h2 data-aos="fade-up" data-aos-easing="ease-in-out">جذور هو نظام موارد بشرية محلي ومرن، بيكبر مع شركتــــــــــــك الناشئـــــــــة خطــــــــــوة بخطــــــــــــــوة</h2>
+        <div class="service_block" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <img src="images/5.png">
+          <h3>نظام إدارة الرواتب</h3>
+          <p>
+            يدير رواتب الموظفين بمنهجية مرنة تركّز على الدفع النقدي، مع إمكانية التحويل البنكي، وإضافة المكافآت والخصومات.
+          </p>
+        </div>
+        <div class="service_block" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <img src="images/7.png">
+          <h3>قوالب واجهة استخدام باللغة العربية</h3>
+          <p>
+            قوالب واجهة استخدام محلية للمديرين والموظفين، تشمل نماذج الإجازات وكشوف المرتبات.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="service_block" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <img src="images/4.png">
+          <h3>نظام الحضور والانصراف</h3>
+          <p>
+            الموظفون يمكنهم تسجيل الحضور باستخدام تحديد الموقع وصورة سيلفي، حتى بدون اتصال بالإنترنت.
+          </p>
+        </div>
+        <div class="service_block" data-aos="fade-up" data-aos-easing="ease-in-out">
+          <img src="images/6.png">
+          <h3>لوحة تحكم المؤسس/المسؤول</h3>
+          <p>
+            لوحة تحكم للإدارة تعرض تنبيهات بخصوص تأخّر الحضور، تجديد العقود، وإعادة ضبط رصيد الإجازات.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+      <!-- Logo & Description -->
+      <div class="col-md-5">
+        <img src="https://juzurhr.com/images/footer_logo.svg" alt="شعار جذور" class="mb-3 footer_logo">
+        <p>
+          جذور هو نظام لإدارة الموارد البشرية في العالم العربي، مصمم خصيصًا للشركات الناشئة والصغيرة اللي محتاجة نظام يفهم طبيعة شغلها فعلاً.
+        </p>
+        <p>team@juzurhr.com</p>
+        <!-- Social Icons -->
+        <div class="d-flex gap-3 mt-3">
+          <a href="https://www.instagram.com/juzurhr/" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.tiktok.com/@juzurhr" class="social-icon"><i class="bi bi-tiktok"></i></a>
+          <a href="https://www.linkedin.com/company/juzurhr/" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/JuzurHR" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <!-- Product Links -->
+      <div class="col-md-4 mb-4 mb-md-0">
+        <h6 class="mb-3">المنتج</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">المزايا</a></li>
+          <li><a href="#" class="text-white text-decoration-none">التسعير</a></li>
+          <li><a href="#" class="text-white text-decoration-none">العرض التوضيحي</a></li>
+          <li><a href="#" class="text-white text-decoration-none">التوثيق والملفات</a></li>
+        </ul>
+      </div>
+
+      <!-- Company Links -->
+      <div class="col-md-3">
+        <h6 class="mb-3">الشركة</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">من نحن</a></li>
+          <li><a href="#" class="text-white text-decoration-none">المدونة</a></li>
+          <li><a href="#" class="text-white text-decoration-none">فرص العمل</a></li>
+          <li><a href="#" class="text-white text-decoration-none">تواصل معنا</a></li>
+        </ul>
+      </div>
+    </div>
+    <br>
+    <div class="copyright">
+        <p class="d-flex align-items-center justify-content-center">
+          إحدي حلول شركة
+          <a href="#"><img src="https://juzurhr.com/images/taqnia_green_A.svg" width="60"></a>
+          جميع الحقوق محفوظة
+        </p>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+// Wait for the document to be fully loaded
+document.addEventListener("DOMContentLoaded", function() {
+    let lastscrollDown = 0;
+    const header = document.querySelector('header');
+    const headerHeight = header.offsetHeight; // Get the natural height of the header
+    const scrollThreshold = 200; // The distance to scroll before hiding the header
+
+    window.addEventListener('scroll', function() {
+        // Get the current scroll position from the top of the page
+        let scrollDown = window.pageYOffset || document.documentElement.scrollDown;
+
+        // Check if we have scrolled past the threshold
+        if (scrollDown > scrollThreshold) {
+            // Check scroll direction
+            if (scrollDown < lastscrollDown) {
+                // Scrolling Down: Hide the header by moving it above the viewport
+                header.style.top = `-${headerHeight}px`;
+            } else {
+                // Scrolling Up: Show the header by bringing it back to the top
+                header.style.top = '0';
+            }
+        } else {
+            // If we are near the top of the page, always show the header
+            header.style.top = '0';
+        }
+
+        // Update the last scroll position
+        // We use "Math.max" to handle potential negative values in some browsers/devices
+        lastscrollDown = Math.max(0, scrollDown);
+    }, false);
+});
+</script>
+
+</body>
+</html>
